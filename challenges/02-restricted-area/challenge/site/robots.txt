@@ -1,0 +1,63 @@
+User-agent: *
+Disallow: /
+
+# ============================================================
+# Sistema: Control Interno de Rastreadores
+# Versión: 3.4.17-pruebas
+# Modo: restringido
+# ============================================================
+
+# NOTA:
+# Descubrimiento automático deshabilitado durante auditoría.
+# Solo revisión manual.
+
+# ----------------------------------
+# Tabla de referencias (obsoleta)
+# ----------------------------------
+# idx:00 -> Zm
+# idx:01 -> xh
+# idx:02 -> Z3
+# idx:03 -> sw
+# idx:04 -> cD
+# idx:05 -> NO
+# idx:06 -> X1
+# idx:07 -> ct
+# idx:08 -> M2
+# idx:09 -> J9
+#
+# El analizador legado espera concatenación
+# en orden ascendente por índice.
+
+# ----------------------------------
+# Diagnósticos codificados
+# ----------------------------------
+# secuencia.b64 = Zm+xh+Z3+sw+cD+NO+X1+ct+M2+J9
+# separador = "+"
+# política-decodificación = RFC4648
+
+# ----------------------------------
+# Notas de mantenimiento
+# ----------------------------------
+# checksum: 5f2a9cdd
+# snapshot: 2024-Q4
+# estado: congelado
+#
+# Recordatorio:
+# "Nunca guardes material sensible a simple vista."
+# "Ofuscación ≠ seguridad."
+
+# ----------------------------------
+# Restos de depuración (ignorar)
+# ----------------------------------
+# tmp_A = Zmxh
+# tmp_B = Z3sw
+# tmp_C = cDNO
+# tmp_D = X1ct
+# tmp_E = M2J9
+#
+# unir(tmp_A..tmp_E) -> token_final
+
+# ----------------------------------
+# Fin del archivo
+# ----------------------------------
+

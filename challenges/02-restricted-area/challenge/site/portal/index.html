@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portal Interno</title>
+  <link rel="icon" href="/assets/logo.png" />
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <img class="logo" src="/assets/logo.png" alt="H4cknet" />
+      <div class="badge">INTERNO • PORTAL</div>
+    </header>
+
+    <section class="card">
+      <h1>Área Restringida</h1>
+      <p class="lead">El acceso a esta sección es limitado.</p>
+      <p>
+        Para continuar, debes demostrar que has obtenido el hallazgo anterior.
+        <span class="small">
+          Pista: deriva la clave de verificación a partir del contenido dentro de
+          <span class="kbd">{ }</span> del resultado del anterior reto, pero invertido.
+        </span>
+      </p>
+
+      <div class="divider"></div>
+
+      <div class="form">
+        <div>
+          <div class="label">Clave de verificación</div>
+          <input id="tokenInput" class="input" placeholder="Introduce la clave…" autocomplete="off" />
+        </div>
+
+        <div class="row">
+          <button id="unlockBtn" class="btn">Desbloquear</button>
+          <span id="result" class="notice" aria-live="polite"></span>
+        </div>
+
+        <div id="hiddenArea" class="hidden">
+          <div class="divider"></div>
+          <p class="lead">Acceso concedido.</p>
+          <p>Descarga el paquete de respaldo interno:</p>
+          <p><a class="link" href="/downloads/backup.zip">backup.zip</a></p>
+          <p class="small">Nota: Este archivo está destinado únicamente para fines de auditoría.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>© Sistemas Internos</span>
+      <span class="dot">•</span>
+      <span>Solo personal autorizado</span>
+    </footer>
+  </main>
+
+  <script src="/portal/app.js"></script>
+</body>
+</html>

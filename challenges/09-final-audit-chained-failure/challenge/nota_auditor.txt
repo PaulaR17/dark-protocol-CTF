@@ -1,0 +1,14 @@
+Nota personal – cierre de auditoría
+
+El incidente no fue resultado de una intrusión directa, sino de una acumulación
+de decisiones tomadas por comodidad durante las pruebas en staging.
+
+Para acelerar validaciones internas, algunos componentes compartieron
+mecanismos de autenticación que no estaban pensados para coexistir más allá
+de ese entorno.
+
+Aunque el acceso quedó limitado, la reutilización de estos elementos terminó
+propagándose a otros artefactos generados durante la auditoría.
+
+Recomiendo revisar cuidadosamente cualquier evidencia producida en ese
+periodo y no asumir que cada componente fue protegido de forma independiente.

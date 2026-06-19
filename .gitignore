@@ -1,0 +1,17 @@
+# Dependencies (challenge source is shipped without them)
+node_modules/
+.venv/
+venv/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Local solving scratch space (keep your own attempts out of the repo)
+solve/
+scratch/
+*.local

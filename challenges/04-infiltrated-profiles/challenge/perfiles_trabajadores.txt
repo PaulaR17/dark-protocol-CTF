@@ -1,0 +1,123 @@
+# Registro de cuentas y descripciones internas del personal - Área Técnica
+# Última actualización: 2026-01-10
+# NOTA: Algunos registros están pendientes de verificación
+
+usuario: carlos.m
+nombre_completo: Carlos Martínez
+departamento: Redes
+rol: Técnico de infraestructura
+observaciones: Contacto con proveedores de hardware. Responsable de red interna y backups nocturnos.
+
+usuario: ana.lorenzo
+nombre_completo: Ana Lorenzo
+departamento: Desarrollo
+rol: Analista junior
+observaciones: Acceso temporal a documentación interna (pendiente renovación).
+
+usuario: soporte01
+nombre_completo: Julia Sierra
+departamento: Soporte
+rol: Técnica nivel 1
+observaciones: Accede desde VPN fuera de horario. Cambio de credenciales pendiente.
+
+usuario: soporte02
+nombre_completo: Álvaro J.
+departamento: Soporte
+rol: Técnico nivel 2
+observaciones: Participa en auditoría interna. Supervisión activa de logs.
+
+usuario: archivador
+nombre_completo: Desconocido
+departamento: Archivos
+rol: Indexador automático
+observaciones: Cuenta generada por script. No modificar sin autorización de sysadmin.
+
+usuario: d.peralta
+nombre_completo: David Peralta
+departamento: Seguridad
+rol: Responsable de credenciales
+observaciones: Última actividad 2025-11-22. Posible baja.
+
+usuario: beta.tester
+nombre_completo: J. Rebollo
+departamento: QA
+rol: Beta tester interno
+observaciones: Genera logs con ID 902x. No posee permisos de red.
+
+usuario: carlitos
+nombre_completo: Carlos Martínez (antiguo formato)
+departamento: REDIRIGIDO
+rol: —
+observaciones: Cuenta obsoleta. No usar. Posible duplicado de carlos.m.
+
+usuario: carlos.m.old
+nombre_completo: Carlos Martínez
+departamento: Antiguos registros
+rol: Técnico de red (baja)
+observaciones: Último acceso en 2023. Deshabilitado por el equipo de IT.
+
+usuario: .carlos_backup
+nombre_completo: —
+departamento: SYS
+rol: copia_bkp
+observaciones: No aparece en base de datos. Revisar coincidencias con 'carlos.m'.
+
+usuario: svc.legacy
+nombre_completo: Servicio Legacy
+departamento: Servicios
+rol: Daemon
+observaciones: Aislar en red interna. Posible fuga de tráfico UDP no documentada.
+
+usuario: car.los
+nombre_completo: ~~
+departamento: ~
+rol: —
+observaciones: formato incorrecto. Revisar autenticidad del registro.
+
+usuario: u.romero
+nombre_completo: Úrsula Romero
+departamento: Auditoría
+rol: Responsable de informes
+observaciones: Acceso privilegiado a archivos .old y .bak
+
+usuario: test.sys
+nombre_completo: —
+departamento: QA/Pruebas
+rol: Usuario de testeo
+observaciones: Generado por error. Validación incompleta. Eliminar si es necesario.
+
+usuario: audit.old
+nombre_completo: Desconocido
+departamento: Seguridad Interna
+rol: ~Antiguo monitor de logs
+observaciones: Análisis en curso. Flag de acceso detectado en sesión 442.
+
+usuario: turko_carlos
+nombre_completo: —
+departamento: Archivos históricos
+rol: —
+observaciones: Usuario alternativo detectado en logs duplicados.
+
+usuario: invitado
+nombre_completo: Usuario Invitado
+departamento: —
+rol: acceso restringido
+observaciones: Nunca habilitado. Entrada por defecto.
+
+usuario: backupsync
+nombre_completo: Respaldo automático
+departamento: SYS
+rol: BackupManager
+observaciones: Procesa sincronizaciones cada 48h. Configuración JSON obsoleta.
+
+usuario: pasante01
+nombre_completo: Andrea S.
+departamento: Desarrollo
+rol: Interna
+observaciones: Acceso limitado a ciertos logs. Revisar directorio /home/pasante01/
+
+usuario: legacy.car.m
+nombre_completo: C. Mtz
+departamento: Migraciones
+rol: —
+observaciones: Redireccionado desde un entorno heredado. No activo.
