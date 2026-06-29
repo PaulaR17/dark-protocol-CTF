@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 07 · Internal traffic audit
 
 > Normal-looking HTTP hides an exfiltration channel — read the traffic, decode the payload, pull the flag.

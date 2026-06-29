@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 08 · Crossed traces
 
 > A field technician's recovered files look like noise — until you notice the naming convention hidden in plain sight.

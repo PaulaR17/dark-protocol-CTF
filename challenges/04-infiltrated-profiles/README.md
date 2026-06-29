@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 04 · Infiltrated profiles
 
 > A credential dump full of decoys — find the right account, crack its hash with a targeted wordlist, and unlock the archive.

@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 06 · Obfuscated runtime
 
 > A file that lies about being a PNG hides a cached chunk of bytecode — and that bytecode validates keys with logic, not luck.

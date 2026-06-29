@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 02 · Restricted Area
 
 > A forgotten staging server left in the open — find what was never meant to be public.

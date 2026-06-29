@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 01 · Open Doors
 
 > A forgotten maintenance server is reachable from the outside — and its `robots.txt` is hiding more than it should.

@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 05 · Maintenance token
 
 > The JAR they left on the tools page contains the recipe for the key that guards the flag.

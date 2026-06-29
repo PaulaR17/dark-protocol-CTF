@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 09 · Final Audit: Chained failure
 
 > No single bug here — just a dozen "small" shortcuts that, stacked together, hand you the whole building.

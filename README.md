@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 <div align="center">
 
 # 🛰️ Dark Protocol — CTF

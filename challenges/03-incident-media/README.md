@@ -1,3 +1,5 @@
+**🌐 English · [Español](README.es.md)**
+
 # 03 · Incident media
 
 > A recovered drive looks like a dump of CCTV snapshots — but one image is hiding far more than a street view.
